@@ -19,7 +19,7 @@ The`/admin/members` page lists all members, select a specific member to manag
 
 ## Creating an invoice
 
-All approved members will have corresponding emails created on the stripe dashboard. To create an invoice, navigate to [https://dashboard.stripe.com/customers](https://dashboard.stripe.com/customers), select the customer you want to invoice, and then click "Create Invoice". This invoice will then show up in the member's dashboard when they click the "Payment" section.
+All approved members will have corresponding emails created on the stripe dashboard. To create an invoice, navigate to [your Stripe Dashboard](https://dashboard.stripe.com/customers), select the customer you want to invoice, and then click "Create Invoice". This invoice will then show up in the member's dashboard when they click the "Payment" section.
 
 ## Managing Learn More Page Content
 
