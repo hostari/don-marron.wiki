@@ -15,7 +15,7 @@ To approve an application, click the "Approve" button. This will create a new 
 
 ## Manage member information
 
-The`/admin/members` page lists all members, select a specific member to manage their information. Admins can upload the member's wardrobe PDF or contract by clicking the "Choose File" button and selecting the appropriate file. They can also send a reset password email to the member if needed.
+The`/admin/members` page lists all members, select a specific member to manage their information. Admins can upload the member's wardrobe PDF or contract by clicking the "Choose File" button and selecting the appropriate file. They can also send a reset password email to the member if needed. Admins can also remove Wardrobe PDFs and Contract PDFs that are uploaded using the red "Remove" button. Users can also be deleted using the red "Delete User" button at any time.
 
 ## Creating an invoice
 
